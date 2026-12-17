@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Makaila Wijaya - CV</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5dddd;
+    font-family: 'DM Sans', sans-serif;
+    color: #292323;
+    padding: 35px 15px;
+}
+
+.cv {
+    max-width: 850px;
+    margin: auto;
+    background: #f9f6f3;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    min-height: 1050px;
+    box-shadow: 0 18px 50px rgba(40,0,0,.2);
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: #650d19;
+    color: #fff;
+    padding: 35px 27px;
+    position: relative;
+    overflow: hidden;
+}
+
+.sidebar::before {
+    content: "FIGHT";
+    position: absolute;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 100px;
+    color: rgba(255,255,255,.035);
+    transform: rotate(-90deg);
+    right: -65px;
+    top: 380px;
+}
+
+.photo-frame {
+    width: 100%;
+    height: 290px;
+    border: 2px solid #d8b5a7;
+    padding: 6px;
+    margin-bottom: 38px;
+    position: relative;
+    z-index: 1;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #420912;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e8caca;
+    font-size: 12px;
+}
+
+.side-section {
+    margin-bottom: 35px;
+    position: relative;
+    z-index: 1;
+}
+
+.side-section h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #e9c5bb;
+    border-bottom: 1px solid rgba(255,255,255,.3);
+    padding-bottom: 9px;
+    margin-bottom: 17px;
+}
+
+.side-section p,
+.side-section li {
+    font-size: 12.5px;
+    line-height: 2;
+    color: #f0e4e1;
+}
+
+.side-section ul {
+    list-style: none;
+}
+
+.side-section li {
+    margin-bottom: 7px;
+}
+
+.side-section li::before {
+    content: "▪";
+    color: #e6b6a8;
+    margin-right: 10px;
+}
+
+/* MAIN */
+.main {
+    padding: 55px 40px;
+}
+
+.header {
+    border-bottom: 4px solid #790e20;
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+}
+
+.header .eyebrow {
+    color: #920f25;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 49px;
+    font-weight: 900;
+    line-height: .98;
+    text-transform: uppercase;
+    color: #251c1d;
+}
+
+.header h1 span {
+    display: block;
+    color: #870f24;
+}
+
+.header .profession {
+    margin-top: 18px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #6c5656;
+}
+
+.section {
+    margin-bottom: 34px;
+}
+
+.section h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #790e20;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.section h2::after {
+    content: "";
+    height: 2px;
+    flex: 1;
+    background: #ddc9c5;
+}
+
+.section p {
+    font-size: 13px;
+    line-height: 1.95;
+    color: #625555;
+    text-align: justify;
+}
+
+.experience {
+    border-left: 4px solid #870f24;
+    padding-left: 18px;
+    margin-top: 17px;
+}
+
+.experience h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #302526;
+    margin-bottom: 7px;
+}
+
+.experience .year {
+    color: #a11b30;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.experience p {
+    font-size: 12.5px;
+}
+
+.skill {
+    margin-bottom: 18px;
+}
+
+.skill-name {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #403333;
+}
+
+.skill-bar {
+    height: 6px;
+    background: #e8ddda;
+}
+
+.skill-level {
+    height: 100%;
+    background: #8b1025;
+}
+
+.quote {
+    background: #eee5e2;
+    border-left: 4px solid #870f24;
+    padding: 21px;
+    margin-top: 35px;
+    color: #633d42;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer {
+    margin-top: 40px;
+    text-align: right;
+    color: #a38d8b;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+@media(max-width:650px) {
+    .cv {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 30px;
+    }
+
+    .photo-frame {
+        max-width: 260px;
+        margin: 0 auto 35px;
+    }
+
+    .main {
+        padding: 35px 27px;
+    }
+
+    .header h1 {
+        font-size: 40px;
+    }
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .cv {
+        box-shadow: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="photo-frame">
+
+            <!-- MASUKKAN LINK FOTO MAkAILA DI SINI -->
+            <img src="LINK-FOTO-KAMU-DI-SINI"
+                 alt="Makaila Wijaya Iskandarany"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+            <div class="photo-placeholder" style="display:none;">
+                INSERT YOUR PHOTO
+            </div>
+
+        </div>
+
+        <div class="side-section">
+            <h3>Personal Details</h3>
+            <p>
+                <strong>AGE</strong><br>
+                18 Years Old
+                <br><br>
+                <strong>LOCATION</strong><br>
+                Bandung, Indonesia
+            </p>
+        </div>
+
+        <div class="side-section">
+            <h3>Core Competencies</h3>
+            <ul>
+                <li>Boxing Techniques</li>
+                <li>Leadership</li>
+                <li>Self-Discipline</li>
+                <li>Physical Coordination</li>
+                <li>Strategic Thinking</li>
+                <li>Team Collaboration</li>
+            </ul>
+        </div>
+
+        <div class="side-section">
+            <h3>Career Interests</h3>
+            <ul>
+                <li>Professional Boxing</li>
+                <li>Sports Management</li>
+                <li>Fitness Industry</li>
+                <li>Sports Coaching</li>
+                <li>Athlete Development</li>
+            </ul>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="header">
+
+            <div class="eyebrow">CURRICULUM VITAE / 2026</div>
+
+            <h1>
+                Makaila Wijaya
+                <span>Iskandarany</span>
+            </h1>
+
+            <div class="profession">
+                BOXING ENTHUSIAST | LEADERSHIP | ATHLETICS
+            </div>
+
+        </header>
+
+        <section class="section">
+            <h2>About Me</h2>
+
+            <p>
+                A passionate and determined individual with a
+                strong interest in boxing and athletic development.
+                Experienced in a boxing organizational environment,
+                with an emphasis on discipline, leadership,
+                perseverance, and personal growth. Possesses
+                the ability to work collaboratively, take
+                responsibility, and maintain focus when facing
+                challenges. Interested in pursuing opportunities
+                within the sports and fitness industry.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Organizational Experience</h2>
+
+            <div class="experience">
+
+                <h4>Boxing Organization</h4>
+
+                <div class="year">
+                    SOUTH BANDUNG
+                </div>
+
+                <p>
+                    Actively involved in a boxing organization
+                    in South Bandung. Developed practical
+                    understanding of sports discipline,
+                    commitment, teamwork, training culture,
+                    and leadership through organizational
+                    participation.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Professional Skills</h2>
+
+            <div class="skill">
+                <div class="skill-name">Boxing & Athletic Skills</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Leadership</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Discipline & Consistency</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:88%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Team Collaboration</div>
+                <div class="skill-bar">
+                    <div class="skill-level" style="width:85%"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section">
+            <h2>Career Objective</h2>
+
+            <p>
+                To explore professional opportunities in the
+                sports and fitness industry, particularly in
+                athletic development, sports leadership,
+                coaching, and sports management. Aspiring to
+                contribute through dedication, leadership,
+                and a continuous commitment to improvement.
+            </p>
+        </section>
+
+        <div class="quote">
+            "Strength is not only measured by power,
+            but by discipline, resilience, and the courage
+            to keep moving forward."
+        </div>
+
+        <div class="footer">
+            PERSONAL PROFILE — 2026
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
